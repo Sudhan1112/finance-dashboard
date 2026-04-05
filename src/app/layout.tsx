@@ -15,6 +15,10 @@ const headingFont = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Zorvyn Finance Dashboard",
   description: "Interactive finance dashboard built with Next.js and Tailwind CSS",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
